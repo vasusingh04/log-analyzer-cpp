@@ -1,0 +1,11 @@
+# build output
+loganalyzer
+build/
+
+# OS junk
+.DS_Store
+
+# editor junk
+.vscode/
+.idea/
+
